@@ -1,5 +1,5 @@
 Name:           lazygit
-Version:	0.66.3
+Version:	0.67.0
 Release:        1%{?dist}
 Summary:        Simple terminal UI for git commands
 License:        MIT
