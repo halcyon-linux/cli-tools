@@ -12,7 +12,7 @@
 %global crate zoxide
 
 Name:           zoxide
-Version:        0.10.0
+Version:        0.11.0
 Release:        1%{?dist}
 Summary:        A smarter cd command for your terminal
 
