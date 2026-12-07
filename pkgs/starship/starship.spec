@@ -9,7 +9,7 @@
 %global crate starship
 
 Name:           starship
-Version:        1.27.0
+Version:        1.28.0
 Release:        1%{?dist}
 Summary:        Minimal, blazing-fast, and infinitely customizable prompt for any shell! ☄🌌️
 
