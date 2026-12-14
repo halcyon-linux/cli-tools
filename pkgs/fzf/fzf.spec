@@ -6,7 +6,7 @@
 %global __os_install_post %{nil}
 
 Name:           fzf
-Version:        0.75.0
+Version:        0.76.0
 Release:        1%{?dist}
 Summary:        A command-line fuzzy finder
 
