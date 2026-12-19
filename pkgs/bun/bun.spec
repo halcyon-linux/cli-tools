@@ -23,7 +23,7 @@
 %global fish_completions_dir %{_datadir}/fish/vendor_completions.d
 
 Name:		bun
-Version:		1.4.5
+Version:		1.5.0
 Release:		1%{?dist}
 Summary:		Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one
 License:		MIT

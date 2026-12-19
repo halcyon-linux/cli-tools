@@ -9,11 +9,11 @@
 # a .NET single-file binary: strip would corrupt the appended bundle
 %global __os_install_post %{nil}
 
-%global markstag 2026-02-08
+%global markstag 2026-12-18
 
 Name:           marksman
-Version:        2026.02.08
-Release:        2%{?dist}
+Version:        2026.12.18
+Release:        1%{?dist}
 Summary:        Markdown LSP server providing completion, goto and diagnostics
 
 License:        MIT
