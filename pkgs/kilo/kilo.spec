@@ -12,7 +12,7 @@
 %define __strip /bin/true
 
 Name:           kilo
-Version:        7.10.0
+Version:        7.11.2
 Release:        1%{?dist}
 Summary:        The AI coding agent built for the terminal
 
