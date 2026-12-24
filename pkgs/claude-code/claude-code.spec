@@ -14,7 +14,7 @@
 %define __strip /bin/true
 
 Name:           claude-code
-Version:        2.1.357
+Version:        2.1.358
 Release:        1%{?dist}
 Summary:        Agentic coding tool that lives in the terminal
 # proprietary: Anthropic PBC, all rights reserved — the legal agreements ship
