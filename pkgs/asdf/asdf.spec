@@ -2,8 +2,8 @@
 # build with modules fetched from the Go proxy at build time) instead of
 # Terra's go2rpm macro machinery — this repo ships bin-only Go packages.
 Name:           asdf
-Version:        0.20.2
-Release:        2%{?dist}
+Version:        0.20.3
+Release:        1%{?dist}
 %define debug_package %{nil}
 Summary:        Extendable version manager with support for Ruby, Node.js, Elixir, Erlang & more
 
