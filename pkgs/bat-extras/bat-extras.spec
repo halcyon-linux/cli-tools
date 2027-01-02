@@ -1,6 +1,6 @@
 Name:           bat-extras
-Version:        2024.08.24
-Release:        2%{?dist}
+Version:        2027.01.02
+Release:        1%{?dist}
 %define debug_package %{nil}
 Summary:        Bash scripts that integrate bat with various command line tools
 BuildArch:      noarch

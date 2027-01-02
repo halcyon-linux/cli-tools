@@ -14,7 +14,7 @@
 %global crate topgrade
 
 Name:           topgrade
-Version:        18.0.0
+Version:        18.1.1
 Release:        1%{?dist}
 Summary:        Upgrade all the things
 
